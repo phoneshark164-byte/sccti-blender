@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>化作光芒 · 双校区影片索引</title>
+<style>
+*{box-sizing:border-box}html{background:#0f191a;color:#e6ebe7;font-family:"Microsoft YaHei",sans-serif}body{max-width:1760px;margin:auto;padding:2vh 3vw 6vh}a{color:#e2c686;text-decoration:none}a:hover{text-decoration:underline}
+header,nav,.row,.meta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{margin:18px 0 28px;border-bottom:1px solid #324241;padding-bottom:18px}header div{letter-spacing:.09em}small,p,.sub{color:#a8b7b3}small{letter-spacing:.08em}h1{font:600 clamp(24px,2.8vw,42px) 'STZhongsong','SimSun',serif;margin:0 0 9px;letter-spacing:.13em}h2{font-size:20px;font-weight:500;letter-spacing:.045em;margin:.6em 0}p{line-height:1.8;font-size:14px;margin:.75em 0}main{display:grid;grid-template-columns:1fr minmax(320px,28%);gap:28px}.lead{min-width:0}video{width:100%;aspect-ratio:16/9;display:block;background:#020609;object-fit:contain}
+.row{margin-top:14px}.meta{font-variant-numeric:tabular-nums;color:#bdcfca;font-size:14px}.sources{border-top:1px solid #364646;padding-top:14px;margin-top:15px}
+button,input{font:inherit;border:1px solid #465250;color:#dfe9e7;background:#172526;padding:.55em .8em;border-radius:5px}button{cursor:pointer;font-size:14px}button:hover,button.pick{color:#f3d58b;border-color:#c4a768;background:#273332}
+input{width:100%;margin:10px 0;font-size:14px}button:focus-visible,input:focus-visible{outline:2px solid #efcc81;outline-offset:2px}
+#queue{display:grid;gap:3px;overflow:auto;max-height:min(72vh,49vw);scrollbar-color:#677875 #172526;scrollbar-width:thin;padding:1px 6px 2px 1px}
+#queue button{display:grid;grid-template-columns:92px auto;align-items:center;gap:13px;text-align:left;border-color:transparent;padding:7px}#queue button.active{border-color:#d9ba75;color:#ffe6aa;background:#243434}#queue button img{display:block;width:100%;border-radius:2px}#queue span{font-size:14px}#queue em{display:block;font:12px Consolas,monospace;letter-spacing:.02em;color:#a9b8b5;margin-top:6px}.cue{padding:0;background:transparent;border:0;color:#efcf8a}.jumps{display:flex;gap:15px;flex-wrap:wrap;padding:12px 0 2px}#count{margin-left:auto;font-size:13px}footer{margin-top:35px;border-top:1px solid #324241;padding-top:12px}
+@media(max-width:920px){main{display:block}aside{margin-top:20px}#queue{max-height:65vh}body{padding:1vh 4vw 4vh}header{margin-bottom:15px}nav,header{font-size:14px}}
+</style></head><body>
+<header><section><h1>化作光芒</h1><div>四川化工职业技术学院 · 双校区三维漫游</div></section>
+<nav><a href="HuazuoGuangmang_4K.mp4">打开 4K 原片 ↗</a><a href="逐层核对.html">立面图册</a><a href="复拍说明.md">制作记录</a></nav></header>
+<main><section class="lead"><video id="movie" preload="metadata" poster="check/01.jpg" controls playsinline src="HuazuoGuangmang_4K.mp4"></video>
+<div class="row"><h2 id="shot"></h2><div><button id="prev">上一镜</button> <button id="next">下一镜</button></div></div>
+<div class="meta"><span id="tc"></span><span id="blend"></span></div>
+<div class="jumps"><button class="cue" data-i="53">校歌说唱 ↗</button><button class="cue" data-i="51">礼堂金字 ↗</button><button class="cue" data-i="4">同心桥双机位 ↗</button><button class="cue" data-i="33">实训基地 ↗</button><button class="cue" data-i="104">醇和楼中轴 ↗</button><button class="cue" data-i="9">博雅礼堂 ↗</button><button class="cue" data-i="27">11A105 ↗</button><button class="cue" data-i="28">11A107 ↗</button><button class="cue" data-i="84">宿舍外景 ↗</button><button class="cue" data-i="100">蓝色跑道 ↗</button><button class="cue" data-i="103">酒谷湖 ↗</button></div>
+<section id="take" hidden></section><section class="sources"><small>实拍核对</small><p id="note"></p><nav id="src"></nav></section></section>
+<aside><div class="row" style="margin-top:0"><button data-f="*" class="pick">全部</button><button data-f="H">护国</button><button data-f="J">酒谷湖</button><span id="count"></span></div>
+<input id="q" placeholder="搜索楼名、房号或焦段" aria-label="搜索镜头"><div id="queue"></div></aside></main>
+<footer><p>3840 × 2160　／　24 帧每秒　／　121 章 · 125 个镜头　／　校歌录音源自 <a href="https://www.sccc.edu.cn/xqw/info/1051/2061.htm">学校七十周年专题网</a>。已配<a href="校歌字幕.srt" download>校歌字幕</a>，无解说。独立工程 <a href="Huguo.blend">护国</a> 与 <a href="Jiuguhu.blend">酒谷湖</a> 可分别换机位。校区尺寸据公开图纸和照片估算，在建、规划和示意体量已标注。</p></footer>
+<script>
+const list=__SHOTS__,el=k=>document.getElementById(k),video=el('movie'),pad=i=>String(i).padStart(2,'0');
+const tc=f=>[Math.floor(f/1440),Math.floor(f/24)%60,f%24].map(pad).join(':');
+let filter='*',idx=0;
+function go(n){if(n<1||n>list.length)return;const r=list[n-1];video.currentTime=r.start/24+.012;show(n);video.play().catch(()=>{})}
+function show(n){
+ if(n===idx)return;idx=n;const r=list[n-1];el('shot').textContent=pad(n)+'　'+r.title;el('tc').textContent=tc(r.start)+' — '+tc(r.start+r.n)+'　分 : 秒 : 帧';
+ el('blend').textContent=(r.campus==='H'?'Huguo':'Jiuguhu')+'.blend　'+r.local+'–'+(r.local+r.n-1)+' 帧';
+ el('prev').disabled=n===1;el('next').disabled=n===list.length;
+ document.querySelectorAll('#queue button').forEach(b=>b.classList.toggle('active',Number(b.dataset.i)===n));
+ const btn=el('b'+n),l=el('queue');if(btn&&!l.matches(':hover')){const d=btn.getBoundingClientRect(),u=l.getBoundingClientRect();if(d.bottom>u.bottom||d.top<u.top)l.scrollTop+=d.top-u.top-90}
+ el('take').hidden=!r.pair;
+ if(r.pair){el('take').innerHTML='<p>点击画面，回看同一地点的两种透视</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">'+r.pair.map(item=>'<button style="padding:0 0 10px;overflow:hidden" data-pos="'+item.start+'"><img style="width:100%;display:block;margin-bottom:10px" src="check/'+pad(n)+item.kind+'.jpg">'+(item.kind==='L'?'远机位　':'近机位　')+item.lens+' mm</button>').join('')+'</div>'}
+ el('note').textContent=r.note;el('src').replaceChildren();for(const [name,url] of r.links){let a=document.createElement('a');a.href=url;a.textContent=name+' ↗';a.target='_blank';a.rel='noopener';el('src').append(a)}
+}
+function build(){
+ const words=el('q').value.trim().toLowerCase().replace(/\s/g,'');el('queue').replaceChildren();
+ const selected=list.filter(r=>(filter==='*'||r.campus===filter)&&(r.title+r.tags).replace(/\s/g,'').toLowerCase().includes(words));
+ el('count').textContent=selected.length+' 章';
+ for(const r of selected){const b=document.createElement('button');b.id='b'+r.num;b.dataset.i=r.num;b.classList.toggle('active',idx===r.num);b.innerHTML='<img width="92" loading="lazy" alt="" src="check/'+pad(r.num)+'.jpg"><span>'+r.title+'<em>'+pad(r.num)+'　'+tc(r.start)+'</em></span>';el('queue').append(b)}
+ if(!selected.length)el('queue').textContent='没有匹配的镜头，试试楼号或校区。';
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.pos){video.currentTime=Number(b.dataset.pos)/24+.01;video.play().catch(()=>{})}if(b.dataset.i)go(Number(b.dataset.i));if(b.dataset.f){filter=b.dataset.f;document.querySelectorAll('[data-f]').forEach(t=>t.classList.toggle('pick',t===b));build()}});
+el('prev').onclick=()=>go(idx-1);el('next').onclick=()=>go(idx+1);el('q').oninput=build;video.ontimeupdate=()=>{let t=video.currentTime*24+.001;show((list.find(r=>r.start+r.n>t)||list.at(-1)).num)};
+build();show(1);const startAtHash=()=>{let n=Number(location.hash.slice(1));if(Number.isInteger(n)&&n>0&&n<=list.length){video.currentTime=list[n-1].start/24+.01;show(n)}};if(video.readyState>=1)startAtHash();else video.onloadedmetadata=startAtHash;
+</script></body></html>

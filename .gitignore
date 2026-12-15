@@ -1,0 +1,9 @@
+# 原始 ZIP 单独保存在私有仓库的 Releases 中
+/SCCTI_4K.zip
+/Anthem31/SCCTI_Blender_41.zip
+/Anthem31/SCCTI_Blender_42.zip
+*.blend[0-9]*
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
