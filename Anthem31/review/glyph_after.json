@@ -1,0 +1,8320 @@
+{
+ "model": "C:\\Users\\XTCH\\Desktop\\data\\SCCTI\\Anthem31\\review\\Huguo.blend",
+ "seconds": 6.85,
+ "summary": [
+  {
+   "n": 58050,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "range": [
+    509,
+    594
+   ],
+   "char": "博",
+   "frames_with_block": 0,
+   "min_px": 507.9,
+   "worst": 509
+  },
+  {
+   "n": 56846,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "range": [
+    509,
+    594
+   ],
+   "char": "雅",
+   "frames_with_block": 0,
+   "min_px": 490.22,
+   "worst": 509
+  },
+  {
+   "n": 39560,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "range": [
+    509,
+    594
+   ],
+   "char": "礼",
+   "frames_with_block": 0,
+   "min_px": 473.27,
+   "worst": 509
+  },
+  {
+   "n": 48934,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "range": [
+    509,
+    594
+   ],
+   "char": "堂",
+   "frames_with_block": 0,
+   "min_px": 450.79,
+   "worst": 509
+  },
+  {
+   "n": 27000,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "range": [
+    3112,
+    3151
+   ],
+   "char": "博",
+   "frames_with_block": 0,
+   "min_px": 418.77,
+   "worst": 3112
+  },
+  {
+   "n": 26440,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "range": [
+    3112,
+    3151
+   ],
+   "char": "雅",
+   "frames_with_block": 0,
+   "min_px": 818.51,
+   "worst": 3112
+  },
+  {
+   "n": 18400,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "range": [
+    3112,
+    3151
+   ],
+   "char": "礼",
+   "frames_with_block": 0,
+   "min_px": 818.73,
+   "worst": 3112
+  },
+  {
+   "n": 22760,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "range": [
+    3112,
+    3151
+   ],
+   "char": "堂",
+   "frames_with_block": 0,
+   "min_px": 408.79,
+   "worst": 3112
+  }
+ ],
+ "frames": [
+  {
+   "frame": 509,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 595.16,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 509,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 578.69,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 509,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 562.52,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 509,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 541.18,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 510,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 594.91,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 510,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 578.44,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 510,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 562.26,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 510,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 540.91,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 511,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 594.3,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 511,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 577.8,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 511,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 561.6,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 511,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 540.22,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 512,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 593.47,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 512,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 576.95,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 512,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 560.72,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 512,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 539.3,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 513,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 592.61,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 513,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 576.06,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 513,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 559.8,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 513,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 538.34,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 514,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 591.86,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 514,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 575.27,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 514,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 558.99,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 514,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 537.5,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 515,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 591.19,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 515,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 574.58,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 515,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 558.28,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 515,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 536.76,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 516,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 590.57,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 516,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 573.94,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 516,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 557.61,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 516,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 536.07,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 517,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 589.95,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 517,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 573.29,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 517,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 556.94,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 517,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 535.37,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 518,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 589.28,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 518,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 572.6,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 518,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 556.23,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 518,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 534.63,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 519,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 588.56,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 519,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 571.86,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 519,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 555.47,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 519,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 533.84,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 520,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 587.82,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 520,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 571.09,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 520,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 554.67,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 520,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 533.01,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 521,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 587.06,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 521,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 570.3,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 521,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 553.85,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 521,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 532.16,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 522,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 586.28,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 522,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 569.5,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 522,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 553.03,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 522,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 531.3,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 523,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 585.49,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 523,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 568.68,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 523,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 552.18,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 523,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 530.43,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 524,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 584.69,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 524,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 567.85,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 524,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 551.33,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 524,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 529.54,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 525,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 583.86,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 525,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 567.0,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 525,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 550.44,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 525,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 528.62,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 526,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 583.01,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 526,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 566.11,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 526,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 549.53,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 526,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 527.68,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 527,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 582.13,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 527,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 565.21,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 527,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 548.6,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 527,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 526.7,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 528,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 581.23,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 528,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 564.27,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 528,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 547.64,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 528,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 525.71,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 529,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 580.3,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 529,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 563.31,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 529,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 546.65,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 529,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 524.68,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 530,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 579.35,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 530,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 562.33,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 530,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 545.63,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 530,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 523.63,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 531,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 578.37,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 531,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 561.32,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 531,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 544.59,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 531,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 522.55,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 532,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 577.37,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 532,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 560.28,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 532,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 543.52,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 532,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 521.44,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 533,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 576.34,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 533,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 559.22,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 533,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 542.43,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 533,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 520.31,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 534,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 575.29,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 534,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 558.13,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 534,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 541.31,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 534,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 519.15,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 535,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 574.21,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 535,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 557.02,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 535,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 540.17,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 535,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 517.97,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 536,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 573.1,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 536,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 555.88,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 536,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 539.0,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 536,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 516.76,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 537,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 571.98,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 537,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 554.72,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 537,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 537.8,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 537,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 515.52,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 538,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 570.83,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 538,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 553.54,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 538,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 536.59,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 538,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 514.27,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 539,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 569.65,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 539,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 552.33,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 539,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 535.35,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 539,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 512.99,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 540,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 568.46,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 540,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 551.1,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 540,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 534.09,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 540,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 511.68,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 541,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 567.24,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 541,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 549.85,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 541,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 532.8,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 541,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 510.36,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 542,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 566.01,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 542,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 548.58,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 542,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 531.5,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 542,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 509.02,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 543,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 564.75,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 543,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 547.29,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 543,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 530.18,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 543,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 507.66,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 544,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 563.48,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 544,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 545.98,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 544,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 528.85,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 544,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 506.29,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 545,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 562.2,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 545,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 544.66,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 545,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 527.5,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 545,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 504.9,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 546,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 560.89,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 546,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 543.33,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 546,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 526.13,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 546,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 503.5,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 547,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 559.58,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 547,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 541.98,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 547,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 524.76,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 547,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 502.09,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 548,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 558.26,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 548,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 540.62,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 548,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 523.37,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 548,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 500.67,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 549,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 556.92,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 549,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 539.26,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 549,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 521.98,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 549,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 499.25,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 550,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 555.58,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 550,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 537.89,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 550,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 520.59,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 550,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 497.82,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 551,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 554.23,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 551,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 536.51,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 551,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 519.19,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 551,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 496.39,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 552,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 552.87,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 552,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 535.13,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 552,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 517.78,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 552,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 494.96,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 553,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 551.52,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 553,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 533.74,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 553,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 516.38,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 553,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 493.53,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 554,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 550.16,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 554,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 532.36,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 554,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 514.98,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 554,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 492.1,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 555,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 548.8,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 555,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 530.98,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 555,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 513.58,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 555,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 490.68,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 556,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 547.45,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 556,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 529.61,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 556,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 512.19,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 556,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 489.27,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 557,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 546.1,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 557,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 528.24,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 557,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 510.81,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 557,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 487.86,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 558,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 544.76,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 558,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 526.87,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 558,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 509.43,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 558,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 486.47,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 559,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 543.42,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 559,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 525.52,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 559,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 508.07,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 559,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 485.09,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 560,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 542.1,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 560,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 524.18,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 560,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 506.72,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 560,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 483.73,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 561,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 540.78,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 561,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 522.85,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 561,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 505.38,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 561,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 482.39,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 562,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 539.48,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 562,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 521.54,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 562,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 504.06,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 562,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 481.06,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 563,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 538.19,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 563,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 520.24,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 563,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 502.76,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 563,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 479.75,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 564,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 536.92,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 564,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 518.96,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 564,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 501.48,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 564,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 478.46,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 565,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 535.66,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 565,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 517.69,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 565,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 500.22,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 565,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 477.2,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 566,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 534.43,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 566,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 516.45,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 566,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 498.97,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 566,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 475.95,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 567,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 533.21,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 567,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 515.23,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 567,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 497.76,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 567,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 474.74,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 568,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 532.01,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 568,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 514.02,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 568,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 496.56,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 568,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 473.54,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 569,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 530.83,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 569,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 512.84,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 569,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 495.39,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 569,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 472.38,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 570,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 529.67,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 570,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 511.69,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 570,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 494.24,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 570,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 471.24,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 571,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 528.54,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 571,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 510.56,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 571,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 493.11,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 571,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 470.12,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 572,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 527.43,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 572,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 509.45,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 572,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 492.02,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 572,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 469.03,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 573,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 526.34,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 573,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 508.36,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 573,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 490.94,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 573,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 467.97,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 574,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 525.27,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 574,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 507.3,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 574,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 489.9,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 574,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 466.94,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 575,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 524.23,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 575,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 506.27,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 575,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 488.88,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 575,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 465.93,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 576,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 523.21,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 576,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 505.25,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 576,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 487.88,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 576,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 464.95,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 577,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 522.21,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 577,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 504.26,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 577,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 486.91,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 577,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 464.0,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 578,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 521.24,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 578,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 503.3,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 578,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 485.96,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 578,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 463.07,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 579,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 520.28,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 579,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 502.35,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 579,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 485.03,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 579,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 462.16,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 580,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 519.35,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 580,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 501.43,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 580,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 484.13,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 580,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 461.28,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 581,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 518.44,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 581,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 500.54,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 581,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 483.26,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 581,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 460.43,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 582,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 517.56,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 582,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 499.67,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 582,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 482.41,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 582,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 459.6,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 583,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 516.69,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 583,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 498.81,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 583,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 481.58,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 583,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 458.79,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 584,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 515.84,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 584,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 497.97,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 584,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 480.76,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 584,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 457.99,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 585,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 514.98,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 585,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 497.14,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 585,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 479.94,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 585,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 457.21,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 586,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 514.13,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 586,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 496.3,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 586,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 479.14,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 586,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 456.42,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 587,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 513.3,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 587,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 495.49,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 587,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 478.34,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 587,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 455.66,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 588,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 512.5,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 588,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 494.71,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 588,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 477.59,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 588,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 454.93,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 589,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 511.76,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 589,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 493.98,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 589,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 476.89,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 589,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 454.26,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 590,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 511.08,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 590,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 493.32,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 590,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 476.25,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 590,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 453.64,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 591,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 510.4,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 591,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 492.65,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 591,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 475.6,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 591,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 453.02,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 592,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 509.62,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 592,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 491.9,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 592,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 474.88,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 592,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 452.33,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 593,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 508.67,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 593,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 490.97,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 593,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 473.99,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 593,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 451.48,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 594,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 507.9,
+   "occluder": {},
+   "under": {
+    "10mm/博.001": 3
+   },
+   "examples": []
+  },
+  {
+   "frame": 594,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 490.22,
+   "occluder": {},
+   "under": {
+    "10mm/雅": 3,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 594,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 473.27,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1,
+    "10mm/礼": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 594,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 450.79,
+   "occluder": {},
+   "under": {
+    "10mm/堂": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3112,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 592.82,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3112,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 843.16,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3112,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 851.09,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3112,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 660.92,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3113,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 591.09,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3113,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 842.96,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3113,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 850.82,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3113,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 658.83,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3114,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 586.62,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3114,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 842.45,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3114,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 850.16,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3114,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 653.58,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3115,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 580.48,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3115,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 841.79,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3115,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 849.29,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3115,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 646.72,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3116,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 573.9,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3116,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 841.11,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3116,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 848.38,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3116,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 639.64,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3117,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 567.99,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3117,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 840.48,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3117,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 847.56,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3117,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 633.23,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3118,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 562.72,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3118,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 839.91,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3118,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 846.8,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3118,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 627.25,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3119,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 557.75,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3119,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 839.33,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3119,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 846.05,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3119,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 621.29,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3120,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 552.65,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3120,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 838.71,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3120,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 845.27,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3120,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 615.01,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3121,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 547.05,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3121,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 838.04,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3121,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 844.41,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3121,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 608.2,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3122,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 540.98,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3122,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 837.31,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3122,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 843.5,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3122,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 600.9,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3123,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 534.56,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3123,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 836.55,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3123,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 842.53,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3123,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 593.21,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3124,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 527.93,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3124,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 835.75,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3124,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 841.52,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3124,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 585.2,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3125,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 521.23,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3125,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 834.93,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3125,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 840.49,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3125,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 576.93,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3126,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 514.51,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3126,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 834.09,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3126,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 839.42,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3126,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 568.44,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3127,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 507.78,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3127,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 833.24,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3127,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 838.33,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3127,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 559.75,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3128,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 501.06,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3128,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 832.36,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3128,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 837.23,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3128,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 550.9,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3129,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 494.38,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3129,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 831.48,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3129,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 836.1,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3129,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 541.95,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3130,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 487.8,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3130,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 830.6,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3130,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 834.98,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3130,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 532.96,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3131,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 481.36,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3131,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 829.73,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3131,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 833.85,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3131,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 524.02,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3132,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 475.15,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3132,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 828.86,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3132,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 832.74,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3132,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 515.18,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3133,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 469.24,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3133,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 828.02,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3133,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 831.65,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3133,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 506.47,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3134,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 463.65,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3134,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 827.19,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3134,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 830.58,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3134,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 498.01,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3135,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 458.4,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3135,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 826.4,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3135,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 829.54,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3135,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 489.84,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3136,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 453.51,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3136,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 825.64,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3136,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 828.55,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3136,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 482.03,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3137,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 449.02,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3137,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 824.92,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3137,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 827.6,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3137,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 474.61,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3138,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 444.91,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3138,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 824.24,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3138,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 826.69,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3138,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 467.56,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3139,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 441.19,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3139,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 823.59,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3139,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 825.83,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3139,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 460.89,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3140,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 437.84,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3140,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 822.98,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3140,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 825.0,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3140,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 454.56,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3141,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 434.83,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3141,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 822.41,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3141,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 824.23,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3141,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 448.6,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3142,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 432.16,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3142,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 821.87,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3142,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 823.5,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3142,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 443.08,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3143,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 429.81,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3143,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 821.39,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3143,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 822.83,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3143,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 438.09,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3144,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 427.76,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3144,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 820.95,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3144,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 822.23,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3144,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 433.69,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3145,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 425.99,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3145,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 820.57,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3145,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 821.7,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3145,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 429.84,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3146,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 424.45,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3146,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 820.21,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3146,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 821.19,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3146,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 426.21,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3147,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 423.05,
+   "occluder": {},
+   "under": {
+    "10mm/dark": 1,
+    "30mm/dark": 1,
+    "60mm/dark": 1,
+    "100mm/dark": 1,
+    "160mm/dark": 1
+   },
+   "examples": []
+  },
+  {
+   "frame": 3147,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 819.85,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3147,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 820.67,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3147,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 422.42,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3148,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 421.69,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3148,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 819.44,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3148,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 820.09,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3148,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 418.22,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3149,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 420.33,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3149,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 819.0,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3149,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 819.46,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3149,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 413.74,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3150,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 419.22,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3150,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 818.65,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3150,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 818.94,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3150,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 410.21,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3151,
+   "char": "博",
+   "n": 675,
+   "clear": 675,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 418.77,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3151,
+   "char": "雅",
+   "n": 661,
+   "clear": 661,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 818.51,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3151,
+   "char": "礼",
+   "n": 460,
+   "clear": 460,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 818.73,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  },
+  {
+   "frame": 3151,
+   "char": "堂",
+   "n": 569,
+   "clear": 569,
+   "blocked": 0,
+   "clip": 0,
+   "miss": 0,
+   "edge_px": 408.79,
+   "occluder": {},
+   "under": {},
+   "examples": []
+  }
+ ]
+}

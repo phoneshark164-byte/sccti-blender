@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同心湖畔 · 逐层核对</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ec;color:#1f3737;font:15px/1.7 "Microsoft YaHei",sans-serif}header,main,footer{max-width:1540px;margin:auto;width:94%}header{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid #bbc8bd}a{color:#185d59;text-underline-offset:4px}button,select{background:transparent;font:inherit;border:0;color:inherit;cursor:pointer;padding:7px 12px;text-align:left;border-radius:4px}button:hover,select:hover{background:#e0e8dd}button.on{color:#fff;background:#194f49}main{display:grid;grid-template-columns:245px minmax(0,1fr);gap:32px;padding:22px 0}aside{position:sticky;top:10px;align-self:start}#index{max-height:74vh;overflow:auto;display:grid;gap:3px;margin-top:12px;padding-right:5px}#index button{font-size:14px;padding:7px 10px}#index small{opacity:.72;padding-right:10px;font:12px monospace}h1{font:600 clamp(24px,3.3vw,48px)/1.4 SimSun,serif;margin:0}h3{font-size:15px;margin:0 0 6px}.strip{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin:0 0 14px}.tag{color:#934121;font:600 14px/1.55 "Microsoft YaHei"}.frame{position:relative;background:#a0a5b1;aspect-ratio:1280/544;overflow:hidden}.frame img{width:100%;display:block}#mark{position:absolute;width:100%;border:1px solid #ffda65;background:#ffda6526;pointer-events:none;display:none;box-shadow:0 0 0 100vh #15262d66;clip-path:inset(-100vh 0)}.tabs{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0 18px}.tabs button{flex:1;text-align:center;min-width:65px;background:#e3e8de}.tabs button.on{background:#194f49}.tabs button small{display:block;font:13px/1.35 Consolas,monospace}.info{display:grid;grid-template-columns:1fr 1fr;gap:28px}.info p{margin:3px 0 10px}#refs{display:flex;gap:8px 22px;flex-wrap:wrap;border-top:1px solid #c3cbbe;padding-top:14px}footer{border-top:1px solid #c3cbbe;padding:18px 0 42px;color:#50645c}#note,#details{color:#40544d}#mobile{display:none}@media(max-width:850px){main,.info{grid-template-columns:1fr;gap:12px}aside{position:static}#index{display:none}#mobile{display:block;width:100%;margin-top:10px;background:#e1e7dd}button{padding:6px}header{font-size:13px}.tabs button{min-width:58px}} 
+
+.search{margin:14px 0 20px;padding:13px 16px;background:#e6eee6;border-left:3px solid #547d72}
+.search div{display:flex;gap:8px 20px;flex-wrap:wrap;align-items:center}.search small{color:#48635a}
+.search strong{min-width:85px}.search div+div{margin-top:5px}.search a{font-weight:500}
+#refs{font-size:14px}a:focus-visible,button:focus-visible{outline:2px solid #8c511f;outline-offset:3px}
+</style>
+<header><b>四川化工职业技术学院　／　建筑立面核对</b><a href="迭代记录.html">返回漫游手记</a></header>
+<main><aside><div id="campuses"><button data-id="H">护国</button><button data-id="J">酒谷湖</button></div><select id="mobile" aria-label="选楼"></select><div id="index"></div></aside>
+<article><div class="strip"><h1 id="name"></h1><span id="quality" class="tag"></span></div>
+<div class="frame"><a id="full" target="_blank"><img id="img" alt="Blender 正交立面"></a><div id="mark"></div></div>
+<div class="strip" style="margin-top:7px"><small id="length"></small><small>点图查看原尺寸　·　选择一层查看标高范围</small></div>
+<div class="tabs" id="floors"></div><div class="info"><div><h3 id="stat"></h3><p id="details"></p></div><div><h3>比对范围与缺项</h3><p id="note"></p></div></div>
+<section class="search" aria-label="社交平台检索"><h3>继续查找实拍</h3>
+<div id="buildingSearch"></div><div id="floorSearch"></div>
+<small>搜索结果会随平台更新，不能作为已核实的证据。宿舍仅检索外立面。</small></section>
+<h3>参考资料与核验记录</h3><div id="refs"></div></article></main>
+<footer>各图均为 Blender 模型立面。重复视角、分翼、门房和车库入口单独列出，选项数不能代表实拍数量。累计标高相对各视图首个标注分段的底部计算，黄框按模型层高投到正交图上，可能跨越挑空、低翼或格栅。屋顶构架、塔吊和设备不计作楼层。资料链接打开原视频或校方页面，部分需要登录。未取得测绘数据、逐间照片或所有楼层的室内图。<br>用键盘 ↑ ↓ 切换建筑，← → 切换楼层。</footer>
+<script>
+const rows=__ROWS__,el=id=>document.getElementById(id),m=el('mark');
+let r,level=0,items;
+function btn(t,fn,on){const b=document.createElement('button');b.innerHTML=t;b.onclick=fn;b.className=on?'on':'';return b}
+function links(id,title,data){
+ const node=el(id);node.replaceChildren();
+ if(!data)return;
+ if(title){const t=document.createElement('strong');t.textContent=title;node.append(t)}
+ for(const [label,url] of data){const a=document.createElement('a');a.textContent=label+' ↗';a.href=url;a.target='_blank';a.rel='noopener noreferrer';node.append(a)}
+}
+function change(target){
+ r=target;items=rows.filter(x=>x.campus===r.campus);
+ for(const b of el('campuses').children){b.className=b.dataset.id===r.campus?'on':'';b.onclick=()=>change(rows.find(x=>x.campus===b.dataset.id))}
+ el('index').replaceChildren(...items.map((x,i)=>btn('<small>'+String(i+1).padStart(2,'0')+'</small>'+x.name,()=>change(x),x===r)));
+ el('mobile').replaceChildren(...items.map((x,i)=>new Option(x.name,i,false,x===r)));el('mobile').onchange=e=>change(items[+e.target.value]);
+ el('index').querySelector('.on').scrollIntoView({block:'nearest'});
+ el('name').textContent=r.name;el('quality').textContent=r.tag;el('note').textContent=r.note;el('img').src=el('full').href='facades/'+r.img;
+ el('length').textContent=r.img.slice(0,3)+'　/　正交视图横向范围 '+r.scale.toFixed(1)+' m';
+ links('refs','',r.refs);links('buildingSearch','整栋',r.search[0]);floor(0);
+}
+function floor(i){
+ level=Number.isInteger(i)?Math.max(0,Math.min(r.heights.length,i)):0;
+ const a=level?r.heights.slice(0,level-1).reduce((x,y)=>x+y,0):0,b=a+(r.heights[level-1]||0),total=r.heights.reduce((x,y)=>x+y,0);
+ links('floorSearch',r.labels[level-1],level?r.search[level]:null);
+ const p=z=>50-100*(z+r.base-r.center)/r.scale*1280/544;
+ m.style.display=level?'block':'none';
+ if(level){m.style.top=p(b)+'%';m.style.height=(p(a)-p(b))+'%'}
+ el('stat').textContent=level?r.labels[level-1]+'　·　+'+a.toFixed(2)+' 至 +'+b.toFixed(2)+' 米':(r.labels[0]==='1F'?'模型 '+r.heights.length+' 层':r.labels[0])+'　·　标注范围 '+total.toFixed(2)+' 米';
+ el('details').textContent=level?r.levels[level-1]:'请选择楼层查看对应的模型高度、实拍线索及待核细节。分层搜索链接会随选择更新。';
+ el('floors').replaceChildren(btn('整栋',()=>floor(0),!level),...r.heights.map((h,j)=>btn(r.labels[j]+'<small>'+h.toFixed(2)+' m</small>',()=>floor(j+1),j+1===level)));
+ try{history.replaceState(null,'','#'+r.img.slice(0,3)+'-'+level)}catch{}
+}
+const [code,num]=location.hash.slice(1).split('-');change(rows.find(x=>x.img.startsWith(code))||rows[0]);if(+num)floor(+num);
+document.addEventListener('keydown',e=>{if(!e.key.startsWith('Arrow')||e.target===el('mobile'))return;e.preventDefault();if(e.key==='ArrowRight'||e.key==='ArrowLeft')floor(level+(e.key==='ArrowRight'?1:-1));else change(items[(items.indexOf(r)+(e.key==='ArrowDown'?1:-1)+items.length)%items.length])})
+</script></html>

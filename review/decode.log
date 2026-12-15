@@ -1,0 +1,384 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'Tongxin_4K.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : 同心湖畔 · 四川化工职业技术学院双校区三维漫游
+    encoder         : Lavf63.1.102
+  Duration: 00:03:12.00, start: 0.000000, bitrate: 82598 kb/s
+  Chapters:
+    Chapter #0:0: start 0.000000, end 6.000000
+      Metadata:
+        title           : 护国校区 · 山水之间
+    Chapter #0:1: start 6.000000, end 11.000000
+      Metadata:
+        title           : 护国大道 · 南门
+    Chapter #0:2: start 11.000000, end 16.000000
+      Metadata:
+        title           : 南门广场 · 化院之睛
+    Chapter #0:3: start 16.000000, end 23.000000
+      Metadata:
+        title           : 同心桥 · 湖上双翼
+    Chapter #0:4: start 23.000000, end 27.000000
+      Metadata:
+        title           : 下层桥 · 路与水
+    Chapter #0:5: start 27.000000, end 31.000000
+      Metadata:
+        title           : 同心桥 · 俯瞰横台
+    Chapter #0:6: start 31.000000, end 35.000000
+      Metadata:
+        title           : 草坪 · 我爱四川化院
+    Chapter #0:7: start 35.000000, end 39.000000
+      Metadata:
+        title           : 博雅礼堂
+    Chapter #0:8: start 39.000000, end 43.000000
+      Metadata:
+        title           : 礼堂 · 剧场
+    Chapter #0:9: start 43.000000, end 47.000000
+      Metadata:
+        title           : 博学楼 · 环形教学区
+    Chapter #0:10: start 47.000000, end 51.000000
+      Metadata:
+        title           : 博学楼 · E 与 F
+    Chapter #0:11: start 51.000000, end 55.000000
+      Metadata:
+        title           : 博学楼 · 理论教室
+    Chapter #0:12: start 55.000000, end 59.000000
+      Metadata:
+        title           : 图书馆
+    Chapter #0:13: start 59.000000, end 63.000000
+      Metadata:
+        title           : 图书馆 · 第三借阅区
+    Chapter #0:14: start 63.000000, end 67.000000
+      Metadata:
+        title           : 勤学楼
+    Chapter #0:15: start 67.000000, end 71.000000
+      Metadata:
+        title           : 勤学楼 · 阶梯教室
+    Chapter #0:16: start 71.000000, end 75.000000
+      Metadata:
+        title           : 乐学楼
+    Chapter #0:17: start 75.000000, end 79.000000
+      Metadata:
+        title           : 乐学楼 · 实训室
+    Chapter #0:18: start 79.000000, end 83.000000
+      Metadata:
+        title           : 工程实训中心
+    Chapter #0:19: start 83.000000, end 88.000000
+      Metadata:
+        title           : 化工工程实训基地
+    Chapter #0:20: start 88.000000, end 91.000000
+      Metadata:
+        title           : 管廊与平台
+    Chapter #0:21: start 91.000000, end 94.000000
+      Metadata:
+        title           : 仪表与阀组
+    Chapter #0:22: start 94.000000, end 97.000000
+      Metadata:
+        title           : 化院家园酒店
+    Chapter #0:23: start 97.000000, end 101.000000
+      Metadata:
+        title           : 溢香园 · 稻粱欢
+    Chapter #0:24: start 101.000000, end 105.000000
+      Metadata:
+        title           : 一期宿舍 · 西侧
+    Chapter #0:25: start 105.000000, end 109.000000
+      Metadata:
+        title           : 宿舍内院
+    Chapter #0:26: start 109.000000, end 113.000000
+      Metadata:
+        title           : 沁香园 · 临窗卡座
+    Chapter #0:27: start 113.000000, end 117.000000
+      Metadata:
+        title           : 分子市商业街
+    Chapter #0:28: start 117.000000, end 120.000000
+      Metadata:
+        title           : 西门廊桥 · 快递中心
+    Chapter #0:29: start 120.000000, end 123.000000
+      Metadata:
+        title           : 西门 · 步行入口
+    Chapter #0:30: start 123.000000, end 126.000000
+      Metadata:
+        title           : 西门廊桥 · 步行道
+    Chapter #0:31: start 126.000000, end 129.000000
+      Metadata:
+        title           : 博毅运动场
+    Chapter #0:32: start 129.000000, end 133.000000
+      Metadata:
+        title           : 体育馆
+    Chapter #0:33: start 133.000000, end 137.000000
+      Metadata:
+        title           : 体育馆 · 室内篮球场
+    Chapter #0:34: start 137.000000, end 141.000000
+      Metadata:
+        title           : 游泳馆
+    Chapter #0:35: start 141.000000, end 144.000000
+      Metadata:
+        title           : 二期运动场 · 蓝色跑道
+    Chapter #0:36: start 144.000000, end 150.000000
+      Metadata:
+        title           : 护国 · 同心湖畔
+    Chapter #0:37: start 150.000000, end 154.000000
+      Metadata:
+        title           : 酒谷湖校区 · 南门
+    Chapter #0:38: start 154.000000, end 160.000000
+      Metadata:
+        title           : 醇和楼 · 广场中轴
+    Chapter #0:39: start 160.000000, end 164.000000
+      Metadata:
+        title           : 醇和楼 · 报告厅
+    Chapter #0:40: start 164.000000, end 168.000000
+      Metadata:
+        title           : 醇和楼 · 阶梯讲堂
+    Chapter #0:41: start 168.000000, end 173.000000
+      Metadata:
+        title           : 醇酿楼 · 川酒学院
+    Chapter #0:42: start 173.000000, end 177.000000
+      Metadata:
+        title           : 醇酿楼 · 调酒实操间
+    Chapter #0:43: start 177.000000, end 181.000000
+      Metadata:
+        title           : 学生公寓 · 3A
+    Chapter #0:44: start 181.000000, end 186.000000
+      Metadata:
+        title           : 田径场 · 醇味苑
+    Chapter #0:45: start 186.000000, end 192.000000
+      Metadata:
+        title           : 酒谷湖 · 全景
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 81804 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+  Stream #0:1[0x2](zho): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 268 kb/s (default)
+    Metadata:
+      handler_name    : 普通话解说 · 配乐与环境声
+  Stream #0:2[0x3](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 256 kb/s
+    Metadata:
+      handler_name    : 配乐与环境声
+  Stream #0:3[0x4](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 256 kb/s
+    Metadata:
+      handler_name    : 纯环境声
+  Stream #0:4[0x5](zho): Subtitle: mov_text (tx3g / 0x67337874), 0 kb/s (default)
+    Metadata:
+      handler_name    : 简体中文
+  Stream #0:5[0x6](eng): Data: bin_data (text / 0x74786574), 0 kb/s
+    Metadata:
+      handler_name    : SubtitleHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+  Stream #0:2 -> #0:2 (aac (native) -> pcm_s16le (native))
+  Stream #0:3 -> #0:3 (aac (native) -> pcm_s16le (native))
+Output #0, null, to 'NUL':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : 同心湖畔 · 四川化工职业技术学院双校区三维漫游
+    encoder         : Lavf63.1.102
+  Chapters:
+    Chapter #0:0: start 0.000000, end 6.000000
+      Metadata:
+        title           : 护国校区 · 山水之间
+    Chapter #0:1: start 6.000000, end 11.000000
+      Metadata:
+        title           : 护国大道 · 南门
+    Chapter #0:2: start 11.000000, end 16.000000
+      Metadata:
+        title           : 南门广场 · 化院之睛
+    Chapter #0:3: start 16.000000, end 23.000000
+      Metadata:
+        title           : 同心桥 · 湖上双翼
+    Chapter #0:4: start 23.000000, end 27.000000
+      Metadata:
+        title           : 下层桥 · 路与水
+    Chapter #0:5: start 27.000000, end 31.000000
+      Metadata:
+        title           : 同心桥 · 俯瞰横台
+    Chapter #0:6: start 31.000000, end 35.000000
+      Metadata:
+        title           : 草坪 · 我爱四川化院
+    Chapter #0:7: start 35.000000, end 39.000000
+      Metadata:
+        title           : 博雅礼堂
+    Chapter #0:8: start 39.000000, end 43.000000
+      Metadata:
+        title           : 礼堂 · 剧场
+    Chapter #0:9: start 43.000000, end 47.000000
+      Metadata:
+        title           : 博学楼 · 环形教学区
+    Chapter #0:10: start 47.000000, end 51.000000
+      Metadata:
+        title           : 博学楼 · E 与 F
+    Chapter #0:11: start 51.000000, end 55.000000
+      Metadata:
+        title           : 博学楼 · 理论教室
+    Chapter #0:12: start 55.000000, end 59.000000
+      Metadata:
+        title           : 图书馆
+    Chapter #0:13: start 59.000000, end 63.000000
+      Metadata:
+        title           : 图书馆 · 第三借阅区
+    Chapter #0:14: start 63.000000, end 67.000000
+      Metadata:
+        title           : 勤学楼
+    Chapter #0:15: start 67.000000, end 71.000000
+      Metadata:
+        title           : 勤学楼 · 阶梯教室
+    Chapter #0:16: start 71.000000, end 75.000000
+      Metadata:
+        title           : 乐学楼
+    Chapter #0:17: start 75.000000, end 79.000000
+      Metadata:
+        title           : 乐学楼 · 实训室
+    Chapter #0:18: start 79.000000, end 83.000000
+      Metadata:
+        title           : 工程实训中心
+    Chapter #0:19: start 83.000000, end 88.000000
+      Metadata:
+        title           : 化工工程实训基地
+    Chapter #0:20: start 88.000000, end 91.000000
+      Metadata:
+        title           : 管廊与平台
+    Chapter #0:21: start 91.000000, end 94.000000
+      Metadata:
+        title           : 仪表与阀组
+    Chapter #0:22: start 94.000000, end 97.000000
+      Metadata:
+        title           : 化院家园酒店
+    Chapter #0:23: start 97.000000, end 101.000000
+      Metadata:
+        title           : 溢香园 · 稻粱欢
+    Chapter #0:24: start 101.000000, end 105.000000
+      Metadata:
+        title           : 一期宿舍 · 西侧
+    Chapter #0:25: start 105.000000, end 109.000000
+      Metadata:
+        title           : 宿舍内院
+    Chapter #0:26: start 109.000000, end 113.000000
+      Metadata:
+        title           : 沁香园 · 临窗卡座
+    Chapter #0:27: start 113.000000, end 117.000000
+      Metadata:
+        title           : 分子市商业街
+    Chapter #0:28: start 117.000000, end 120.000000
+      Metadata:
+        title           : 西门廊桥 · 快递中心
+    Chapter #0:29: start 120.000000, end 123.000000
+      Metadata:
+        title           : 西门 · 步行入口
+    Chapter #0:30: start 123.000000, end 126.000000
+      Metadata:
+        title           : 西门廊桥 · 步行道
+    Chapter #0:31: start 126.000000, end 129.000000
+      Metadata:
+        title           : 博毅运动场
+    Chapter #0:32: start 129.000000, end 133.000000
+      Metadata:
+        title           : 体育馆
+    Chapter #0:33: start 133.000000, end 137.000000
+      Metadata:
+        title           : 体育馆 · 室内篮球场
+    Chapter #0:34: start 137.000000, end 141.000000
+      Metadata:
+        title           : 游泳馆
+    Chapter #0:35: start 141.000000, end 144.000000
+      Metadata:
+        title           : 二期运动场 · 蓝色跑道
+    Chapter #0:36: start 144.000000, end 150.000000
+      Metadata:
+        title           : 护国 · 同心湖畔
+    Chapter #0:37: start 150.000000, end 154.000000
+      Metadata:
+        title           : 酒谷湖校区 · 南门
+    Chapter #0:38: start 154.000000, end 160.000000
+      Metadata:
+        title           : 醇和楼 · 广场中轴
+    Chapter #0:39: start 160.000000, end 164.000000
+      Metadata:
+        title           : 醇和楼 · 报告厅
+    Chapter #0:40: start 164.000000, end 168.000000
+      Metadata:
+        title           : 醇和楼 · 阶梯讲堂
+    Chapter #0:41: start 168.000000, end 173.000000
+      Metadata:
+        title           : 醇酿楼 · 川酒学院
+    Chapter #0:42: start 173.000000, end 177.000000
+      Metadata:
+        title           : 醇酿楼 · 调酒实操间
+    Chapter #0:43: start 177.000000, end 181.000000
+      Metadata:
+        title           : 学生公寓 · 3A
+    Chapter #0:44: start 181.000000, end 186.000000
+      Metadata:
+        title           : 田径场 · 醇味苑
+    Chapter #0:45: start 186.000000, end 192.000000
+      Metadata:
+        title           : 酒谷湖 · 全景
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709/unknown/unknown, progressive), 3840x2160 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 24 fps, 24 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      handler_name    : VideoHandler
+  Stream #0:1(zho): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : 普通话解说 · 配乐与环境声
+  Stream #0:2(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : 配乐与环境声
+  Stream #0:3(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : 纯环境声
+frame=   72 fps=0.0 q=-0.0 size=N/A time=00:00:04.01 bitrate=N/A speed=7.77x elapsed=0:00:00.51    
+frame=  155 fps=150 q=-0.0 size=N/A time=00:00:07.46 bitrate=N/A speed=7.25x elapsed=0:00:01.03    
+frame=  248 fps=160 q=-0.0 size=N/A time=00:00:11.34 bitrate=N/A speed=7.33x elapsed=0:00:01.54    
+frame=  331 fps=160 q=-0.0 size=N/A time=00:00:14.80 bitrate=N/A speed=7.18x elapsed=0:00:02.06    
+frame=  415 fps=161 q=-0.0 size=N/A time=00:00:18.30 bitrate=N/A speed= 7.1x elapsed=0:00:02.57    
+frame=  511 fps=165 q=-0.0 size=N/A time=00:00:22.29 bitrate=N/A speed=7.21x elapsed=0:00:03.09    
+frame=  611 fps=170 q=-0.0 size=N/A time=00:00:26.47 bitrate=N/A speed=7.35x elapsed=0:00:03.60    
+frame=  681 fps=165 q=-0.0 size=N/A time=00:00:29.37 bitrate=N/A speed=7.13x elapsed=0:00:04.11    
+frame=  759 fps=164 q=-0.0 size=N/A time=00:00:32.64 bitrate=N/A speed=7.04x elapsed=0:00:04.63    
+frame=  855 fps=166 q=-0.0 size=N/A time=00:00:36.62 bitrate=N/A speed=7.11x elapsed=0:00:05.14    
+frame=  947 fps=167 q=-0.0 size=N/A time=00:00:40.46 bitrate=N/A speed=7.13x elapsed=0:00:05.67    
+frame= 1063 fps=172 q=-0.0 size=N/A time=00:00:45.31 bitrate=N/A speed=7.32x elapsed=0:00:06.18    
+frame= 1159 fps=173 q=-0.0 size=N/A time=00:00:49.30 bitrate=N/A speed=7.35x elapsed=0:00:06.70    
+frame= 1301 fps=180 q=-0.0 size=N/A time=00:00:55.21 bitrate=N/A speed=7.65x elapsed=0:00:07.22    
+frame= 1387 fps=179 q=-0.0 size=N/A time=00:00:58.79 bitrate=N/A speed= 7.6x elapsed=0:00:07.73    
+frame= 1510 fps=183 q=-0.0 size=N/A time=00:01:03.93 bitrate=N/A speed=7.75x elapsed=0:00:08.24    
+frame= 1611 fps=184 q=-0.0 size=N/A time=00:01:08.13 bitrate=N/A speed=7.78x elapsed=0:00:08.76    
+frame= 1751 fps=189 q=-0.0 size=N/A time=00:01:13.96 bitrate=N/A speed=7.97x elapsed=0:00:09.28    
+frame= 1879 fps=192 q=-0.0 size=N/A time=00:01:19.29 bitrate=N/A speed=8.09x elapsed=0:00:09.79    
+frame= 1948 fps=189 q=-0.0 size=N/A time=00:01:22.17 bitrate=N/A speed=7.97x elapsed=0:00:10.31    
+frame= 2023 fps=187 q=-0.0 size=N/A time=00:01:25.31 bitrate=N/A speed=7.88x elapsed=0:00:10.82    
+frame= 2091 fps=184 q=-0.0 size=N/A time=00:01:28.12 bitrate=N/A speed=7.77x elapsed=0:00:11.34    
+frame= 2203 fps=186 q=-0.0 size=N/A time=00:01:32.80 bitrate=N/A speed=7.83x elapsed=0:00:11.85    
+frame= 2303 fps=186 q=-0.0 size=N/A time=00:01:36.96 bitrate=N/A speed=7.84x elapsed=0:00:12.37    
+frame= 2422 fps=188 q=-0.0 size=N/A time=00:01:41.93 bitrate=N/A speed=7.91x elapsed=0:00:12.88    
+frame= 2503 fps=187 q=-0.0 size=N/A time=00:01:45.30 bitrate=N/A speed=7.86x elapsed=0:00:13.40    
+frame= 2599 fps=187 q=-0.0 size=N/A time=00:01:49.31 bitrate=N/A speed=7.86x elapsed=0:00:13.91    
+frame= 2710 fps=188 q=-0.0 size=N/A time=00:01:53.92 bitrate=N/A speed=7.89x elapsed=0:00:14.44    
+frame= 2806 fps=188 q=-0.0 size=N/A time=00:01:57.93 bitrate=N/A speed=7.88x elapsed=0:00:14.95    
+frame= 2895 fps=187 q=-0.0 size=N/A time=00:02:01.64 bitrate=N/A speed=7.86x elapsed=0:00:15.46    
+frame= 2983 fps=187 q=-0.0 size=N/A time=00:02:05.31 bitrate=N/A speed=7.84x elapsed=0:00:15.97    
+frame= 3055 fps=185 q=-0.0 size=N/A time=00:02:08.29 bitrate=N/A speed=7.78x elapsed=0:00:16.49    
+frame= 3119 fps=183 q=-0.0 size=N/A time=00:02:10.96 bitrate=N/A speed= 7.7x elapsed=0:00:17.01    
+frame= 3206 fps=183 q=-0.0 size=N/A time=00:02:14.59 bitrate=N/A speed=7.68x elapsed=0:00:17.52    
+frame= 3302 fps=183 q=-0.0 size=N/A time=00:02:18.60 bitrate=N/A speed=7.68x elapsed=0:00:18.03    
+frame= 3382 fps=182 q=-0.0 size=N/A time=00:02:21.93 bitrate=N/A speed=7.65x elapsed=0:00:18.56    
+frame= 3431 fps=180 q=-0.0 size=N/A time=00:02:23.97 bitrate=N/A speed=7.55x elapsed=0:00:19.06    
+frame= 3495 fps=178 q=-0.0 size=N/A time=00:02:26.64 bitrate=N/A speed=7.48x elapsed=0:00:19.59    
+frame= 3548 fps=176 q=-0.0 size=N/A time=00:02:28.84 bitrate=N/A speed= 7.4x elapsed=0:00:20.11    
+frame= 3592 fps=174 q=-0.0 size=N/A time=00:02:30.67 bitrate=N/A speed=7.31x elapsed=0:00:20.62    
+frame= 3704 fps=175 q=-0.0 size=N/A time=00:02:35.34 bitrate=N/A speed=7.35x elapsed=0:00:21.13    
+frame= 3807 fps=176 q=-0.0 size=N/A time=00:02:39.63 bitrate=N/A speed=7.37x elapsed=0:00:21.65    
+frame= 3951 fps=178 q=-0.0 size=N/A time=00:02:45.63 bitrate=N/A speed=7.47x elapsed=0:00:22.16    
+frame= 4063 fps=179 q=-0.0 size=N/A time=00:02:50.30 bitrate=N/A speed=7.51x elapsed=0:00:22.67    
+frame= 4160 fps=179 q=-0.0 size=N/A time=00:02:54.33 bitrate=N/A speed=7.51x elapsed=0:00:23.20    
+frame= 4263 fps=180 q=-0.0 size=N/A time=00:02:58.64 bitrate=N/A speed=7.53x elapsed=0:00:23.72    
+frame= 4347 fps=179 q=-0.0 size=N/A time=00:03:02.14 bitrate=N/A speed=7.51x elapsed=0:00:24.23    
+frame= 4462 fps=180 q=-0.0 size=N/A time=00:03:06.92 bitrate=N/A speed=7.55x elapsed=0:00:24.75    
+frame= 4559 fps=180 q=-0.0 size=N/A time=00:03:10.97 bitrate=N/A speed=7.56x elapsed=0:00:25.26    
+[out#0/null @ 000001f88032c040] video:1908KiB audio:108000KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 4608 fps=181 q=-0.0 Lsize=N/A time=00:03:12.00 bitrate=N/A speed=7.52x elapsed=0:00:25.52    

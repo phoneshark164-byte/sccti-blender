@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同心桥与南门两翼 · 同机位复拍</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#182f31;font:16px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1248px;margin:auto;padding:3vh 3vw 6vh}header,nav,.under{display:flex;align-items:center;flex-wrap:wrap;gap:9px 16px}
+header,.under{justify-content:space-between}h1{font:600 clamp(22px,3vw,36px)/1.45 STZhongsong,serif;letter-spacing:.04em;margin:4px 0}small{letter-spacing:.1em;color:#577373}nav{margin:14px 0}
+button,a{color:#15595a;font:inherit;cursor:pointer}button{border-radius:5px;border:1px solid #c6cecd;background:transparent;padding:6px 15px}button[aria-pressed=true]{background:#16474b;color:white;border-color:#16474b}
+figure{margin:0;position:relative;overflow:hidden;background:#203635;aspect-ratio:16/9;border-radius:6px;--pos:47%}img,input,.split{position:absolute;width:100%;height:100%;inset:0}input{opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}figure:focus-within{outline:3px solid #efa747}#old{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}.split{width:2px;background:#fff;left:var(--pos);box-shadow:0 0 8px #0005}.split:after{content:"◀　▶";font-size:12px;color:#16474b;white-space:nowrap;position:absolute;top:50%;transform:translate(-50%,-50%);border-radius:40px;background:white;padding:6px 9px}b{background:#0e232bd6;position:absolute;top:12px;padding:4px 12px;font-size:14px;border-radius:3px;color:white}.left{left:12px}.right{right:12px}.under{margin-top:9px;color:#436264;font-size:14px}.desc{font-size:17px;max-width:53em;margin:.8em 0 .6em}footer{border-top:1px solid #ccd7d5;padding-top:1em;color:#566a67;font-size:14px}a{margin-right:12px;text-underline-offset:4px} @media(max-width:600px){nav{gap:4px}button{font-size:14px;padding:4px 8px}.desc{font-size:15px}}
+</style><main><header><h1>同心桥与南门两翼</h1><small>四川化院　/　护国校区　/　第 39 轮</small></header>
+<nav><button aria-pressed="true">湖面望勤学楼</button><button>正对南门</button><button>斜俯两翼</button></nav>
+<figure><img id="now" alt="新台地" src="datum-bridge39.jpg"><img id="old" alt="原地面" src="datum-bridge38.jpg"><div class="split"></div><b class="left">修改前</b><b class="right">修改后</b><input type="range" min="0" max="100" value="47" aria-label="拖动分界线对比同机位画面"></figure>
+<div class="under"><span>拖动中线对比，也可以用左右方向键。</span><span><a id="a" href="datum-bridge38.jpg">旧图</a><a id="b" href="datum-bridge39.jpg">新图</a></span></div>
+<p class="desc" id="desc"></p>
+<footer><a href="道路与围网对照.html#entry">查看第 40 轮南门内分流与围网</a>本页保留第 38、39 轮标高对照，图中道路为旧版。<br>两次试拍使用相同的三维相机位置、朝向与焦距。图中均为 Blender 渲染。高差按引桥接平关系推算，没有现场测量值。<br>
+<a href="https://www.720yun.com/t/cdvkzm8lzpe?scene_id=83050750">720 云 · 同心湖</a><a href="https://www.sccc.edu.cn/info/1391/85391.htm">校方 · 勤学楼</a><a href="https://www.sccc.edu.cn/info/1391/85381.htm">校方 · 图书馆</a><a href="https://www.sccc.edu.cn/info/1391/88251.htm">校方 · 南门</a><a href="https://jjbgs.sccc.edu.cn/info/1032/1055.htm">施工航拍</a><a href="南区标高.md">复核记录</a></footer>
+</main><script>
+const views=[['bridge','38 mm　观察桥栏上方的窗带和桥下的坡脚。勤学楼的层数、层高保持不变，楼前通道由 0.107 米升到 11.637 米。'],['wings','31 mm　南门和同心桥保持原标高。以门楼檐口作参照，左侧图书馆和右侧勤学楼的四层翼均已高出门楼。'],['south','25 mm　看南门两端的黑栏引桥。东侧通向勤学楼，西侧通向图书馆。两侧高地向湖岸环路下降，桥下保留通行空间。']]
+const buttons=[...document.querySelectorAll('button')],find=s=>document.querySelector(s)
+buttons.forEach((btn,i)=>btn.onclick=()=>{buttons.forEach(t=>t.setAttribute('aria-pressed',t===btn));const [name,txt]=views[i];find('#desc').textContent=txt;find('#a').href=find('#old').src='datum-'+name+'38.jpg';find('#b').href=find('#now').src='datum-'+name+'39.jpg'})
+find('input').oninput=e=>find('figure').style.setProperty('--pos',e.target.value+'%')
+buttons[0].click()
+</script></html>

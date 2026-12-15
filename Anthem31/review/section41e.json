@@ -1,0 +1,2154 @@
+{
+ "source": "C:\\Users\\XTCH\\Desktop\\data\\SCCTI\\Anthem31\\review\\Huguo.blend",
+ "unit": "m",
+ "scale": 1.0,
+ "buildings": {
+  "图书馆 B · 校史馆／两报告厅": {
+   "first_floor": 11.829,
+   "roof": 33.422,
+   "wall_top": 33.94,
+   "foundation": {
+    "tested": 6992,
+    "over_3cm": null,
+    "over_20cm": null
+   },
+   "apron": {
+    "tested": 28164,
+    "over_3cm": null,
+    "over_20cm": null
+   }
+  },
+  "图书馆 A · 藏书／自习／阅览": {
+   "first_floor": 11.829,
+   "roof": 28.022,
+   "wall_top": 28.54,
+   "foundation": {
+    "tested": 6478,
+    "over_3cm": null,
+    "over_20cm": null
+   },
+   "apron": {
+    "tested": 26804,
+    "over_3cm": null,
+    "over_20cm": null
+   }
+  },
+  "综合办公楼 · 端墙竖字与内弧窗带": {
+   "first_floor": 11.829,
+   "roof": 30.422,
+   "wall_top": 30.94,
+   "foundation": {
+    "tested": 7478,
+    "over_3cm": null,
+    "over_20cm": null
+   },
+   "apron": {
+    "tested": 29616,
+    "over_3cm": null,
+    "over_20cm": null
+   }
+  },
+  "11 勤学楼 A · 智慧教室": {
+   "first_floor": 11.829,
+   "roof": 33.422,
+   "wall_top": 33.94,
+   "foundation": {
+    "tested": 7340,
+    "over_3cm": null,
+    "over_20cm": null
+   },
+   "apron": {
+    "tested": 29688,
+    "over_3cm": null,
+    "over_20cm": null
+   }
+  },
+  "11 勤学楼 B · 阶梯教室": {
+   "first_floor": 11.829,
+   "roof": 28.022,
+   "wall_top": 28.54,
+   "foundation": {
+    "tested": 6828,
+    "over_3cm": null,
+    "over_20cm": null
+   },
+   "apron": {
+    "tested": 27832,
+    "over_3cm": null,
+    "over_20cm": null
+   }
+  },
+  "乐学楼 · 端墙竖字与内弧窗带": {
+   "first_floor": 11.828,
+   "roof": 29.822,
+   "wall_top": 30.34,
+   "foundation": {
+    "tested": 7514,
+    "over_3cm": null,
+    "over_20cm": null
+   },
+   "apron": {
+    "tested": 29532,
+    "over_3cm": null,
+    "over_20cm": null
+   }
+  }
+ },
+ "bridges": {
+  "西": {
+   "axis_samples": [
+    {
+     "chainage": 0.05,
+     "xy": [
+      -154.789,
+      -258.09
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 15.05,
+     "xy": [
+      -141.599,
+      -265.233
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 30.05,
+     "xy": [
+      -128.409,
+      -272.376
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 39.05,
+     "xy": [
+      -120.495,
+      -276.662
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 41.049,
+     "xy": [
+      -118.736,
+      -277.614
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 51.049,
+     "xy": [
+      -109.943,
+      -282.376
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 60.049,
+     "xy": [
+      -102.029,
+      -286.661
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 65.05,
+     "xy": [
+      -97.632,
+      -289.043
+     ],
+     "grade": 11.346,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 73.047,
+     "xy": [
+      -90.599,
+      -292.85
+     ],
+     "grade": 7.159,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 73.983,
+     "xy": [
+      -89.765,
+      -293.274
+     ],
+     "grade": 6.606,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 74.918,
+     "xy": [
+      -88.914,
+      -293.661
+     ],
+     "grade": 6.056,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 75.855,
+     "xy": [
+      -88.045,
+      -294.012
+     ],
+     "grade": 5.565,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 76.794,
+     "xy": [
+      -87.161,
+      -294.328
+     ],
+     "grade": 5.08,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 77.738,
+     "xy": [
+      -86.261,
+      -294.612
+     ],
+     "grade": 4.536,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 78.688,
+     "xy": [
+      -85.345,
+      -294.865
+     ],
+     "grade": 3.989,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 79.645,
+     "xy": [
+      -84.415,
+      -295.089
+     ],
+     "grade": 3.443,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 80.609,
+     "xy": [
+      -83.471,
+      -295.286
+     ],
+     "grade": 2.899,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 81.582,
+     "xy": [
+      -82.513,
+      -295.457
+     ],
+     "grade": 2.357,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 82.565,
+     "xy": [
+      -81.542,
+      -295.605
+     ],
+     "grade": 1.815,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 83.552,
+     "xy": [
+      -80.563,
+      -295.73
+     ],
+     "grade": 1.346,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 84.553,
+     "xy": [
+      -79.567,
+      -295.836
+     ],
+     "grade": 0.866,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 85.564,
+     "xy": [
+      -78.56,
+      -295.924
+     ],
+     "grade": 1.458,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 86.584,
+     "xy": [
+      -77.542,
+      -295.995
+     ],
+     "grade": 2.1,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 87.614,
+     "xy": [
+      -76.514,
+      -296.051
+     ],
+     "grade": 2.746,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 88.653,
+     "xy": [
+      -75.475,
+      -296.095
+     ],
+     "grade": 3.397,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 89.702,
+     "xy": [
+      -74.428,
+      -296.128
+     ],
+     "grade": 4.053,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 90.758,
+     "xy": [
+      -73.371,
+      -296.151
+     ],
+     "grade": 4.713,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 91.823,
+     "xy": [
+      -72.306,
+      -296.167
+     ],
+     "grade": 5.378,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 92.896,
+     "xy": [
+      -71.234,
+      -296.177
+     ],
+     "grade": 6.047,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 93.976,
+     "xy": [
+      -70.154,
+      -296.183
+     ],
+     "grade": 6.72,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 95.063,
+     "xy": [
+      -69.067,
+      -296.187
+     ],
+     "grade": 7.397,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 96.155,
+     "xy": [
+      -67.974,
+      -296.19
+     ],
+     "grade": 8.078,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 97.25,
+     "xy": [
+      -66.88,
+      -296.195
+     ],
+     "grade": 8.709,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 98.353,
+     "xy": [
+      -65.777,
+      -296.204
+     ],
+     "grade": 9.345,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 99.461,
+     "xy": [
+      -64.668,
+      -296.217
+     ],
+     "grade": 9.983,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 100.574,
+     "xy": [
+      -63.556,
+      -296.238
+     ],
+     "grade": 10.624,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 101.69,
+     "xy": [
+      -62.441,
+      -296.266
+     ],
+     "grade": 11.266,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 102.809,
+     "xy": [
+      -61.322,
+      -296.306
+     ],
+     "grade": 11.551,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 103.931,
+     "xy": [
+      -60.201,
+      -296.357
+     ],
+     "grade": 11.551,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 105.057,
+     "xy": [
+      -59.078,
+      -296.423
+     ],
+     "grade": 11.551,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 106.187,
+     "xy": [
+      -57.95,
+      -296.503
+     ],
+     "grade": 11.551,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 108.775,
+     "xy": [
+      -55.367,
+      -296.661
+     ],
+     "grade": 11.551,
+     "deck": 11.648,
+     "surface": 11.648,
+     "width": 11.24
+    },
+    {
+     "chainage": 111.363,
+     "xy": [
+      -52.784,
+      -296.82
+     ],
+     "grade": 11.551,
+     "deck": 11.658,
+     "surface": 11.658,
+     "width": 10.98
+    },
+    {
+     "chainage": 113.951,
+     "xy": [
+      -50.2,
+      -296.978
+     ],
+     "grade": 11.644,
+     "deck": 11.669,
+     "surface": 11.669,
+     "width": 10.72
+    },
+    {
+     "chainage": 116.539,
+     "xy": [
+      -47.617,
+      -297.136
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 10.46
+    },
+    {
+     "chainage": 119.128,
+     "xy": [
+      -45.034,
+      -297.295
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 10.2
+    },
+    {
+     "chainage": 121.716,
+     "xy": [
+      -42.45,
+      -297.453
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 9.94
+    },
+    {
+     "chainage": 124.304,
+     "xy": [
+      -39.867,
+      -297.611
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 9.68
+    },
+    {
+     "chainage": 126.892,
+     "xy": [
+      -37.284,
+      -297.77
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 9.42
+    },
+    {
+     "chainage": 129.48,
+     "xy": [
+      -34.7,
+      -297.928
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 9.16
+    },
+    {
+     "chainage": 132.068,
+     "xy": [
+      -32.117,
+      -298.086
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 8.9
+    },
+    {
+     "chainage": 134.657,
+     "xy": [
+      -29.534,
+      -298.245
+     ],
+     "grade": 11.655,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 8.64
+    }
+   ],
+   "center": [
+    -128.453,
+    -272.352
+   ],
+   "direction": [
+    -0.879,
+    0.476
+   ],
+   "z": 11.637,
+   "gate_y": -307.311,
+   "end": [
+    -27.0,
+    -298.4
+   ],
+   "building_farther_north": true,
+   "minimum_y": -303.051,
+   "inside_gate_m": 4.26,
+   "pier_clearance_lower_bound": 0.76,
+   "max_grade_pct": 0.42,
+   "missing_deck": null,
+   "walk_step": null,
+   "gaps": null,
+   "grade_overlap": null,
+   "steps": null,
+   "obstacles": {},
+   "lamps": [
+    {
+     "xy": [
+      -142.064,
+      -275.023
+     ],
+     "in_lane": false
+    },
+    {
+     "xy": [
+      -206.064,
+      -280.023
+     ],
+     "in_lane": false
+    },
+    {
+     "xy": [
+      -220.064,
+      -286.023
+     ],
+     "in_lane": false
+    },
+    {
+     "xy": [
+      -170.064,
+      -245.023
+     ],
+     "in_lane": false
+    }
+   ],
+   "turn_pads": [
+    {
+     "center": [
+      -228.0,
+      -154.0,
+      0.082
+     ],
+     "cross_level": {
+      "samples": 160,
+      "max": 0.0132,
+      "where": [
+       -224.556,
+       -162.315
+      ],
+      "min": -0.0,
+      "from": [
+       -227.0,
+       -154.0
+      ],
+      "to": [
+       -219.173,
+       -155.756
+      ]
+     }
+    }
+   ]
+  },
+  "东": {
+   "axis_samples": [
+    {
+     "chainage": 0.05,
+     "xy": [
+      151.238,
+      -256.205
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 15.05,
+     "xy": [
+      138.605,
+      -264.292
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 30.049,
+     "xy": [
+      125.972,
+      -272.379
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 39.048,
+     "xy": [
+      118.394,
+      -277.23
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 41.05,
+     "xy": [
+      116.707,
+      -278.31
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 51.05,
+     "xy": [
+      108.285,
+      -283.701
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 60.049,
+     "xy": [
+      100.706,
+      -288.553
+     ],
+     "grade": 11.519,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 65.05,
+     "xy": [
+      96.494,
+      -291.249
+     ],
+     "grade": 10.342,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 71.047,
+     "xy": [
+      91.443,
+      -294.481
+     ],
+     "grade": 7.023,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 71.982,
+     "xy": [
+      90.638,
+      -294.959
+     ],
+     "grade": 6.467,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 72.917,
+     "xy": [
+      89.808,
+      -295.387
+     ],
+     "grade": 5.926,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 73.854,
+     "xy": [
+      88.953,
+      -295.769
+     ],
+     "grade": 5.433,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 74.796,
+     "xy": [
+      88.073,
+      -296.107
+     ],
+     "grade": 4.944,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 75.745,
+     "xy": [
+      87.171,
+      -296.402
+     ],
+     "grade": 4.418,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 76.704,
+     "xy": [
+      86.246,
+      -296.658
+     ],
+     "grade": 3.865,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 77.675,
+     "xy": [
+      85.301,
+      -296.877
+     ],
+     "grade": 3.313,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 78.657,
+     "xy": [
+      84.336,
+      -297.061
+     ],
+     "grade": 2.763,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 79.648,
+     "xy": [
+      83.357,
+      -297.211
+     ],
+     "grade": 2.216,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 80.656,
+     "xy": [
+      82.356,
+      -297.332
+     ],
+     "grade": 1.676,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 81.679,
+     "xy": [
+      81.338,
+      -297.425
+     ],
+     "grade": 1.22,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 82.715,
+     "xy": [
+      80.304,
+      -297.493
+     ],
+     "grade": 0.733,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 83.764,
+     "xy": [
+      79.256,
+      -297.538
+     ],
+     "grade": 1.193,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 84.826,
+     "xy": [
+      78.194,
+      -297.561
+     ],
+     "grade": 1.857,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 85.901,
+     "xy": [
+      77.119,
+      -297.566
+     ],
+     "grade": 2.526,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 86.987,
+     "xy": [
+      76.033,
+      -297.555
+     ],
+     "grade": 3.201,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 88.079,
+     "xy": [
+      74.941,
+      -297.531
+     ],
+     "grade": 3.879,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 89.185,
+     "xy": [
+      73.835,
+      -297.495
+     ],
+     "grade": 4.564,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 90.3,
+     "xy": [
+      72.721,
+      -297.449
+     ],
+     "grade": 5.253,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 91.423,
+     "xy": [
+      71.6,
+      -297.397
+     ],
+     "grade": 5.945,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 92.552,
+     "xy": [
+      70.472,
+      -297.341
+     ],
+     "grade": 6.64,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 93.686,
+     "xy": [
+      69.339,
+      -297.282
+     ],
+     "grade": 7.292,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 94.825,
+     "xy": [
+      68.202,
+      -297.224
+     ],
+     "grade": 7.947,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 95.966,
+     "xy": [
+      67.062,
+      -297.169
+     ],
+     "grade": 8.604,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 97.11,
+     "xy": [
+      65.92,
+      -297.118
+     ],
+     "grade": 9.262,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 98.254,
+     "xy": [
+      64.777,
+      -297.075
+     ],
+     "grade": 9.921,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 99.398,
+     "xy": [
+      63.633,
+      -297.042
+     ],
+     "grade": 10.579,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 100.54,
+     "xy": [
+      62.491,
+      -297.021
+     ],
+     "grade": 11.237,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 101.68,
+     "xy": [
+      61.351,
+      -297.014
+     ],
+     "grade": 11.551,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 102.818,
+     "xy": [
+      60.214,
+      -297.024
+     ],
+     "grade": 11.551,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 103.951,
+     "xy": [
+      59.081,
+      -297.053
+     ],
+     "grade": 11.551,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 105.083,
+     "xy": [
+      57.95,
+      -297.102
+     ],
+     "grade": 11.551,
+     "deck": 11.637,
+     "surface": 11.637,
+     "width": 11.5
+    },
+    {
+     "chainage": 107.668,
+     "xy": [
+      55.367,
+      -297.21
+     ],
+     "grade": 11.551,
+     "deck": 11.648,
+     "surface": 11.648,
+     "width": 11.24
+    },
+    {
+     "chainage": 110.254,
+     "xy": [
+      52.784,
+      -297.319
+     ],
+     "grade": 11.551,
+     "deck": 11.658,
+     "surface": 11.658,
+     "width": 10.98
+    },
+    {
+     "chainage": 112.839,
+     "xy": [
+      50.2,
+      -297.427
+     ],
+     "grade": 11.644,
+     "deck": 11.669,
+     "surface": 11.669,
+     "width": 10.72
+    },
+    {
+     "chainage": 115.425,
+     "xy": [
+      47.617,
+      -297.535
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 10.46
+    },
+    {
+     "chainage": 118.011,
+     "xy": [
+      45.034,
+      -297.644
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 10.2
+    },
+    {
+     "chainage": 120.596,
+     "xy": [
+      42.45,
+      -297.752
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 9.94
+    },
+    {
+     "chainage": 123.182,
+     "xy": [
+      39.867,
+      -297.86
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 9.68
+    },
+    {
+     "chainage": 125.767,
+     "xy": [
+      37.284,
+      -297.969
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 9.42
+    },
+    {
+     "chainage": 128.353,
+     "xy": [
+      34.7,
+      -298.077
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 9.16
+    },
+    {
+     "chainage": 130.939,
+     "xy": [
+      32.117,
+      -298.185
+     ],
+     "grade": 11.644,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 8.9
+    },
+    {
+     "chainage": 133.524,
+     "xy": [
+      29.534,
+      -298.294
+     ],
+     "grade": 11.655,
+     "deck": 11.679,
+     "surface": 11.679,
+     "width": 8.64
+    }
+   ],
+   "center": [
+    126.014,
+    -272.352
+   ],
+   "direction": [
+    0.842,
+    0.539
+   ],
+   "z": 11.637,
+   "gate_y": -307.311,
+   "end": [
+    27.0,
+    -298.4
+   ],
+   "building_farther_north": true,
+   "minimum_y": -303.322,
+   "inside_gate_m": 3.989,
+   "pier_clearance_lower_bound": 0.76,
+   "max_grade_pct": 0.415,
+   "missing_deck": null,
+   "walk_step": null,
+   "gaps": null,
+   "grade_overlap": null,
+   "steps": null,
+   "obstacles": {},
+   "lamps": [
+    {
+     "xy": [
+      141.936,
+      -275.023
+     ],
+     "in_lane": false
+    },
+    {
+     "xy": [
+      205.936,
+      -280.023
+     ],
+     "in_lane": false
+    },
+    {
+     "xy": [
+      219.936,
+      -286.023
+     ],
+     "in_lane": false
+    },
+    {
+     "xy": [
+      169.936,
+      -245.023
+     ],
+     "in_lane": false
+    }
+   ],
+   "turn_pads": [
+    {
+     "center": [
+      231.0,
+      -155.0,
+      0.082
+     ],
+     "cross_level": {
+      "samples": 160,
+      "max": 0.0056,
+      "where": [
+       222.173,
+       -156.756
+      ],
+      "min": -0.0,
+      "from": [
+       232.0,
+       -155.0
+      ],
+      "to": [
+       239.827,
+       -156.756
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "roads": {
+  "西court": {
+   "anchor_samples": [
+    {
+     "xyz": [
+      -161.0,
+      -252.0,
+      11.595
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -219.0,
+      -268.0,
+      11.595
+     ],
+     "ground": 11.519
+    }
+   ],
+   "sample_count": 1359,
+   "axis_length": 77.955,
+   "buried": null,
+   "axis_buried": null,
+   "overlaid": null,
+   "axis_gaps": null,
+   "steps": null,
+   "building_intersection": null,
+   "headroom": {},
+   "missing_wall": null,
+   "max_slope_pct": 0.0,
+   "minimum_y": -278.269,
+   "inside_gate_m": 29.042
+  },
+  "西apron": {
+   "anchor_samples": [
+    {
+     "xyz": [
+      -178.0,
+      -263.0,
+      11.582
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -215.0,
+      -257.0,
+      11.582
+     ],
+     "ground": 11.519
+    }
+   ],
+   "sample_count": 956,
+   "axis_length": 55.12,
+   "buried": null,
+   "axis_buried": null,
+   "overlaid": null,
+   "axis_gaps": null,
+   "steps": null,
+   "building_intersection": null,
+   "headroom": {},
+   "missing_wall": null,
+   "max_slope_pct": 0.0,
+   "minimum_y": -267.825,
+   "inside_gate_m": 39.486
+  },
+  "西turn": {
+   "anchor_samples": [
+    {
+     "xyz": [
+      -218.203,
+      -268.094,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -223.688,
+      -270.625,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -232.5,
+      -276.062,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -238.312,
+      -283.188,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -237.719,
+      -289.391,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -229.562,
+      -292.438,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -215.172,
+      -292.25,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -197.969,
+      -290.469,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -183.062,
+      -289.922,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -172.188,
+      -287.812,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -164.172,
+      -282.891,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -157.281,
+      -275.25,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -154.047,
+      -265.469,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -154.75,
+      -257.5,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -156.812,
+      -253.375,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -157.0,
+      -253.0,
+      11.587
+     ],
+     "ground": 11.519
+    }
+   ],
+   "sample_count": 2670,
+   "axis_length": 142.403,
+   "buried": null,
+   "axis_buried": null,
+   "overlaid": null,
+   "axis_gaps": null,
+   "steps": null,
+   "building_intersection": null,
+   "headroom": {},
+   "missing_wall": null,
+   "max_slope_pct": 0.0,
+   "minimum_y": -296.185,
+   "inside_gate_m": 11.126
+  },
+  "西ramp": {
+   "anchor_samples": [
+    {
+     "xyz": [
+      -161.031,
+      -253.75,
+      11.598
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -161.875,
+      -247.0,
+      11.595
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -163.375,
+      -235.0,
+      11.592
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -164.969,
+      -222.531,
+      11.592
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      -167.156,
+      -207.766,
+      11.569
+     ],
+     "ground": 11.457
+    },
+    {
+     "xyz": [
+      -171.938,
+      -197.5,
+      10.914
+     ],
+     "ground": 6.377
+    },
+    {
+     "xyz": [
+      -180.562,
+      -190.797,
+      9.152
+     ],
+     "ground": 0.707
+    },
+    {
+     "xyz": [
+      -193.031,
+      -183.062,
+      6.222
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      -206.266,
+      -177.188,
+      3.342
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      -216.812,
+      -171.938,
+      1.231
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      -223.656,
+      -165.047,
+      0.182
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      -227.219,
+      -156.188,
+      0.083
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      -228.0,
+      -154.0,
+      0.082
+     ],
+     "ground": -1.0
+    }
+   ],
+   "sample_count": 2427,
+   "axis_length": 131.713,
+   "buried": null,
+   "axis_buried": null,
+   "overlaid": null,
+   "axis_gaps": null,
+   "steps": null,
+   "building_intersection": null,
+   "headroom": {},
+   "missing_wall": null,
+   "max_slope_pct": 20.25,
+   "minimum_y": -254.556,
+   "inside_gate_m": 52.755
+  },
+  "西spur": {
+   "anchor_samples": [
+    {
+     "xyz": [
+      -201.0,
+      -142.0,
+      0.066
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      -145.0,
+      -111.0,
+      0.066
+     ],
+     "ground": -1.0
+    }
+   ],
+   "sample_count": 1628,
+   "axis_length": 94.026,
+   "buried": null,
+   "axis_buried": null,
+   "overlaid": null,
+   "axis_gaps": null,
+   "steps": null,
+   "building_intersection": null,
+   "headroom": {},
+   "missing_wall": null,
+   "max_slope_pct": 0.0,
+   "minimum_y": -158.094,
+   "inside_gate_m": 149.217
+  },
+  "东court": {
+   "anchor_samples": [
+    {
+     "xyz": [
+      161.0,
+      -252.0,
+      11.595
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      219.0,
+      -268.0,
+      11.595
+     ],
+     "ground": 11.519
+    }
+   ],
+   "sample_count": 1390,
+   "axis_length": 79.907,
+   "buried": null,
+   "axis_buried": null,
+   "overlaid": null,
+   "axis_gaps": null,
+   "steps": null,
+   "building_intersection": null,
+   "headroom": {},
+   "missing_wall": null,
+   "max_slope_pct": 0.0,
+   "minimum_y": -278.269,
+   "inside_gate_m": 29.042
+  },
+  "东apron": {
+   "anchor_samples": [
+    {
+     "xyz": [
+      178.0,
+      -263.0,
+      11.582
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      215.0,
+      -257.0,
+      11.582
+     ],
+     "ground": 11.519
+    }
+   ],
+   "sample_count": 956,
+   "axis_length": 55.12,
+   "buried": null,
+   "axis_buried": null,
+   "overlaid": null,
+   "axis_gaps": null,
+   "steps": null,
+   "building_intersection": null,
+   "headroom": {},
+   "missing_wall": null,
+   "max_slope_pct": 0.0,
+   "minimum_y": -267.825,
+   "inside_gate_m": 39.486
+  },
+  "东turn": {
+   "anchor_samples": [
+    {
+     "xyz": [
+      218.203,
+      -268.094,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      223.688,
+      -270.625,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      232.5,
+      -276.062,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      238.312,
+      -283.188,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      237.719,
+      -289.391,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      229.562,
+      -292.438,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      215.172,
+      -292.25,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      197.969,
+      -290.469,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      183.062,
+      -289.922,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      172.188,
+      -287.812,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      164.172,
+      -282.891,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      157.281,
+      -275.25,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      154.047,
+      -265.469,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      154.75,
+      -257.5,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      156.812,
+      -253.375,
+      11.587
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      157.0,
+      -253.0,
+      11.587
+     ],
+     "ground": 11.519
+    }
+   ],
+   "sample_count": 2670,
+   "axis_length": 142.403,
+   "buried": null,
+   "axis_buried": null,
+   "overlaid": null,
+   "axis_gaps": null,
+   "steps": null,
+   "building_intersection": null,
+   "headroom": {},
+   "missing_wall": null,
+   "max_slope_pct": 0.0,
+   "minimum_y": -296.185,
+   "inside_gate_m": 11.126
+  },
+  "东ramp": {
+   "anchor_samples": [
+    {
+     "xyz": [
+      161.0,
+      -254.0,
+      11.598
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      161.328,
+      -249.078,
+      11.596
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      162.219,
+      -237.75,
+      11.593
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      163.625,
+      -225.0,
+      11.592
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      165.125,
+      -210.188,
+      11.593
+     ],
+     "ground": 11.519
+    },
+    {
+     "xyz": [
+      167.609,
+      -198.375,
+      11.228
+     ],
+     "ground": 8.193
+    },
+    {
+     "xyz": [
+      172.406,
+      -190.188,
+      10.002
+     ],
+     "ground": 3.432
+    },
+    {
+     "xyz": [
+      181.031,
+      -178.422,
+      7.437
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      193.125,
+      -168.25,
+      4.5
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      204.328,
+      -161.875,
+      1.94
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      211.75,
+      -159.219,
+      0.339
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      216.484,
+      -158.094,
+      0.088
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      224.875,
+      -156.312,
+      0.087
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      230.781,
+      -155.047,
+      0.087
+     ],
+     "ground": -1.0
+    }
+   ],
+   "sample_count": 2549,
+   "axis_length": 136.57,
+   "buried": null,
+   "axis_buried": null,
+   "overlaid": null,
+   "axis_gaps": null,
+   "steps": null,
+   "building_intersection": null,
+   "headroom": {},
+   "missing_wall": null,
+   "max_slope_pct": 22.73,
+   "minimum_y": -254.298,
+   "inside_gate_m": 53.013
+  },
+  "东spur": {
+   "anchor_samples": [
+    {
+     "xyz": [
+      201.0,
+      -142.0,
+      0.066
+     ],
+     "ground": -1.0
+    },
+    {
+     "xyz": [
+      145.0,
+      -111.0,
+      0.066
+     ],
+     "ground": -1.0
+    }
+   ],
+   "sample_count": 1683,
+   "axis_length": 97.175,
+   "buried": null,
+   "axis_buried": null,
+   "overlaid": null,
+   "axis_gaps": null,
+   "steps": null,
+   "building_intersection": null,
+   "headroom": {},
+   "missing_wall": null,
+   "max_slope_pct": 0.0,
+   "minimum_y": -159.111,
+   "inside_gate_m": 148.2
+  }
+ },
+ "notes": "World metres. Foundation uses construction skirt underside, with nominal 26 mm ground gap. Bridge sampled at 0.10 m pitch. Road tests use the actual quads for court, apron, return loop, ramp and spur with 5 rays every 0.29 m and sparse headroom tests. Check max_slope_pct on the smoothed centerline. Turn pads radius 9.1 m sampled at 5 radii. Negative -1 indicates no surface."
+}
